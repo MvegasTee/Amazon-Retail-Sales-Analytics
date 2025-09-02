@@ -82,7 +82,16 @@ Amazon-Retail-Sails-Analytics/
 ## Tools & Technologies  
 - Python (Pandas, Jupyter Lab) → Data Cleaning & Preprocessing  
 - Power BI → Interactive Dashboard & Data Visualization  
-- GitHub → Project documentation and portfolio showcase  
+- GitHub → Project documentation and portfolio showcase
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=Jupyter&logoColor=white" alt="Jupyter"/>
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+</p>
+
 ---
 
 ## About This Project  
@@ -101,5 +110,6 @@ It reflects my ability to:
 - Dataset: [Amazon Retail Dataset (https://www.kaggle.com/datasets/karkavelrajaj/amazon-sales-dataset)]  
 - Documentation: [Pandas, Numpy, Power BI official docs (https://numpy.org/doc/)] 
 - Inspiration: [Portfolio-style analytics projects from data community (https://dribbble.com/search/dashboard)] 
+
 
 ---
